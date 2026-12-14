@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-14T17:11:20.529017Z",
+  "_captured_run_id": "r_72a8b556727d4793883f4a70376db804",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "30 rows created in PROJET.WINE from REFFILE.",
+    "NOTE: PROJET.WINE data set was successfully created.",
+    "NOTE: PROCEDURE IMPORT used",
+    "NOTE: PROCEDURE CONTENTS used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

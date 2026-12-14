@@ -1,0 +1,44 @@
+                                                   The Jenner System               17:11 Monday, December 14, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        PROJET.WINE            Observations          30
+                          Member Type          DATA                   Variables             12
+                          Engine               PARQUET                Indexes               0
+                          Created              12/14/2026 17:11:12    Observation Length    96
+                          Last Modified        12/14/2026 17:11:12    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+                                         Data Set Page Size  8192
+                                         Max Obs per Page    84
+                                         Filename            ././/wine.parquet
+                                         Release Created     1.5.141
+                                         Host Created        LINUX
+                                         Inode Number        3704759
+                                         Access Permission   rw-r--r--
+                                         File Size (bytes)   8724
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                  #    Variable                Type    Len    Informat
+
+                                 11    alcohol                 Num       8    BEST32.
+                                  5    chlorides               Num       8    BEST32.
+                                  3    citric_acid             Num       8    BEST32.
+                                  8    density                 Num       8    BEST32.
+                                  1    fixed_acidity           Num       8    BEST32.
+                                  6    free_sulfur_dioxide     Num       8    BEST32.
+                                  9    pH                      Num       8    BEST32.
+                                 12    quality                 Num       8    BEST32.
+                                  4    residual_sugar          Num       8    BEST32.
+                                 10    sulphates               Num       8    BEST32.
+                                  7    total_sulfur_dioxide    Num       8    BEST32.
+                                  2    volatile_acidity        Num       8    BEST32.
+
