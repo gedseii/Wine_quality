@@ -1,0 +1,74 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          libname PROJET './';
+NOTE: Libref PROJET was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_72a8b556727d4793883f4a70376db804
+4          /* stand-ins for the SAS Studio macros the generated import code calls */
+5          %macro web_drop_table(t); proc datasets lib=work nolist; run; quit; %mend;
+6          %macro web_open_table(t); %mend;
+7          /* write a 30-row sample of winequality-red.csv to the path the script imports */
+8          data _null_;
+9            file 'wine.csv';
+10           input;
+11           put _infile_;
+12         datalines;
+44         ;
+45         run;
+NOTE: Writing to file 'wine.csv' (/tmp/work/r_72a8b556727d4793883f4a70376db804/wine.csv)
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+46
+47         /* Code généré (IMPORT) */
+48         /* Fichier source : wine.csv */
+49         /* Chemin source : /home/u59563281/sasuser.v94 */
+50         /* Code généré le : 09/11/2021 11:52 */
+51
+52         %web_drop_table(PROJET.WINE);
+NOTE: PROCEDURE DATASETS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+53
+54
+55         FILENAME REFFILE 'wine.csv';
+56
+57         PROC IMPORT DATAFILE=REFFILE
+58         	DBMS=CSV
+59         	OUT=PROJET.WINE;
+60         	GETNAMES=YES;
+61         RUN;
+30 rows created in PROJET.WINE from REFFILE.
+NOTE: PROJET.WINE data set was successfully created.
+NOTE: PROCEDURE IMPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+62
+63         PROC CONTENTS DATA=PROJET.WINE;
+64         RUN;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+65
+66
+67         %web_open_table(PROJET.WINE);
+68
+69         /*METHODE DESCRIPTIVE*/
+70
+71         /*ANALYSE UNIVARIEE */
+72
+73         /*ANALYSE BIVARIEE*/
+74
+75         /*ANALYSE MULTIVARIEE*/
+76
+77         /*METHODE PREDICTIVE*/

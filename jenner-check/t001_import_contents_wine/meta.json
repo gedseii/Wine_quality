@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_contents_wine",
+  "source_file": "predictionWine.sas",
+  "source_blob_sha": "bc24a118c6b0c1c409efcc7e13ae0a04314225c6",
+  "source_commit": "21484e86f5cd083d1bb065b93aebbad29dd147c3",
+  "notes": "PROC IMPORT of the wine CSV + PROC CONTENTS; only the input path was redirected (to a 30-row sample of winequality-red.csv written by autoexec.sas) and the two SAS Studio table macros are stubbed in autoexec.sas."
+}
